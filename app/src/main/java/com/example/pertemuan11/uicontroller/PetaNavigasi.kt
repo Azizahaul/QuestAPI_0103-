@@ -6,10 +6,10 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.mydatasiswa.uicontroller.route.DestinasiEntry
-import com.example.mydatasiswa.uicontroller.route.DestinasiHome
-import com.example.mydatasiswa.view.EntrySiswaScreen
-import com.example.mydatasiswa.view.HomeScreen
+import com.example.pertemuan11.route.DestinasiEntry
+import com.example.pertemuan11.route.DestinasiHome
+import com.example.pertemuan11.view.EntrySiswaScreen
+import com.example.pertemuan11.view.HomeScreen
 
 @Composable
 fun DataSiswaApp(
