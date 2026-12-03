@@ -1,6 +1,7 @@
 package com.example.pertemuan11.view
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -38,7 +39,7 @@ import com.example.pertemuan11.modeldata.DataSiswa
 import com.example.pertemuan11.uicontroller.route.DestinasiHome
 import com.example.pertemuan11.viewmodel.HomeViewModel
 import com.example.pertemuan11.viewmodel.StatusUiSiswa
-import com.example.pertemuan11.viewmodel.PenyediaViewModel
+import com.example.pertemuan11.viewmodel.provider.PenyediaViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -107,6 +108,7 @@ fun HomeBody(
         }
     }
 }
+
 @Composable
 fun LoadingScreen(modifier: Modifier = Modifier) {
     Image(
