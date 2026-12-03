@@ -25,13 +25,12 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.pertemuan11.R
+import com.example.pertemuan11.modeldata.DetailSiswa
+import com.example.pertemuan11.modeldata.UIStateSiswa
 import com.example.pertemuan11.uicontroller.route.DestinasiEntry
-import com.example.pertemuan11.viewmodel.DetailSiswa
 import com.example.pertemuan11.viewmodel.EntryViewModel
-import com.example.pertemuan11.viewmodel.UIStateSiswa
-import com.example.pertemuan11.viewmodel.PenyediaViewModel
+import com.example.pertemuan11.viewmodel.provider.PenyediaViewModel
 import kotlinx.coroutines.launch
-
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -141,7 +140,7 @@ fun FormTambahSiswa(
             )
         }
         HorizontalDivider(
-            modifier = Modifier.padding(bottom = dimensionResource(R.dimen.padding_medium)),
+            modifier = Modifier.padding(bottom = dimensionResource(id = R.dimen.padding_medium)),
             thickness = dimensionResource(R.dimen.padding_small),
             color = DividerDefaults.color
         )
