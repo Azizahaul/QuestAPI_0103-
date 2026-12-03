@@ -6,8 +6,8 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.pertemuan11.route.DestinasiEntry
-import com.example.pertemuan11.route.DestinasiHome
+import com.example.pertemuan11.uicontroller.route.DestinasiEntry
+import com.example.pertemuan11.uicontroller.route.DestinasiHome
 import com.example.pertemuan11.view.EntrySiswaScreen
 import com.example.pertemuan11.view.HomeScreen
 

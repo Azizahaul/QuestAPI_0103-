@@ -35,7 +35,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.pertemuan11.R
 import com.example.pertemuan11.modeldata.DataSiswa
-import com.example.pertemuan11.route.DestinasiHome
+import com.example.pertemuan11.uicontroller.route.DestinasiHome
 import com.example.pertemuan11.viewmodel.HomeViewModel
 import com.example.pertemuan11.viewmodel.StatusUiSiswa
 import com.example.pertemuan11.viewmodel.PenyediaViewModel
