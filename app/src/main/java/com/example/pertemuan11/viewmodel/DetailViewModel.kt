@@ -11,6 +11,7 @@ import com.example.pertemuan11.repositori.RepositoryDataSiswa
 import com.example.pertemuan11.uicontroller.route.DestinasiDetail
 import kotlinx.coroutines.launch
 import retrofit2.HttpException
+import retrofit2.Response
 import java.io.IOException
 
 sealed interface StatusUIDetail {
@@ -41,6 +42,19 @@ class DetailViewModel(
             } catch (e: HttpException) {
                 StatusUIDetail.Error
             }
+        }
+    }
+
+    suspend fun hapusSatuSiswa() {
+        try {
+            val resp: Response<Void> = repositoryDataSiswa.hapusSatuSiswa(idSiswa)
+            if (resp.isSuccessful) {
+                println("Sukses Hapus Data: ${resp.message()}")
+            } else {
+                println("Gagal Hapus Data: ${resp.errorBody()}")
+            }
+        } catch (e: Exception) {
+            println("Error koneksi saat hapus data: ${e.message}")
         }
     }
 }
